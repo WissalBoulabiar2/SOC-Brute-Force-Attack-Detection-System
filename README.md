@@ -345,16 +345,12 @@ MIT License - Feel free to use for learning and portfolio purposes
 
 ## 👨‍💻 Author
 
-**Yassine Mkacher**
-- Data Science & AI Engineering Student
-- SESAME University, Tunisia
-- Focus: Cybersecurity, ML, Deep Learning
+**Wissal Boulabiar**
+- Cyber Security Engineering Student
+- Sup'com, Tunisia
+- Focus: Cybersecurity
 
-## Related Projects
 
-- [SmartPathAI](https://github.com/yourusername/smartpathai) - Educational AI Platform
-- [Facial Recognition System](https://github.com/yourusername/facial-recognition) - Computer Vision Security
-- More at: [Your Portfolio](https://yourportfolio.com)
 
 ## References
 
