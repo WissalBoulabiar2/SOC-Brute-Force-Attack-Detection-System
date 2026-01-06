@@ -1,0 +1,75 @@
+{
+  "scan_time": "2026-01-06T12:26:27.406787",
+  "statistics": {
+    "total_logs": 90,
+    "failed_attempts": 81,
+    "successful_logins": 9,
+    "unique_ips": 6,
+    "unique_usernames": 7,
+    "total_alerts": 3
+  },
+  "alerts": [
+    {
+      "ip": "203.0.113.45",
+      "attempts": 39,
+      "usernames": [
+        "root"
+      ],
+      "severity": "CRITICAL",
+      "first_seen": "2026-01-06 12:26:27",
+      "last_seen": "2026-01-06 12:26:27"
+    },
+    {
+      "ip": "198.51.100.88",
+      "attempts": 26,
+      "usernames": [
+        "admin"
+      ],
+      "severity": "CRITICAL",
+      "first_seen": "2026-01-06 12:26:27",
+      "last_seen": "2026-01-06 12:26:27"
+    },
+    {
+      "ip": "185.220.101.52",
+      "attempts": 10,
+      "usernames": [
+        "user"
+      ],
+      "severity": "HIGH",
+      "first_seen": "2026-01-06 12:26:27",
+      "last_seen": "2026-01-06 12:26:27"
+    }
+  ],
+  "top_attackers": [
+    {
+      "ip": "203.0.113.45",
+      "attempts": 39,
+      "severity": "CRITICAL"
+    },
+    {
+      "ip": "198.51.100.88",
+      "attempts": 26,
+      "severity": "CRITICAL"
+    },
+    {
+      "ip": "185.220.101.52",
+      "attempts": 10,
+      "severity": "HIGH"
+    },
+    {
+      "ip": "192.168.1.102",
+      "attempts": 3,
+      "severity": "LOW"
+    },
+    {
+      "ip": "10.0.0.20",
+      "attempts": 2,
+      "severity": "LOW"
+    },
+    {
+      "ip": "10.0.0.25",
+      "attempts": 1,
+      "severity": "LOW"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+================================================================================
+SOC BRUTE FORCE ATTACK ANALYSIS REPORT
+================================================================================
+
+Generated: 2026-01-06 10:58:23
+
+EXECUTIVE SUMMARY
+--------------------------------------------------------------------------------
+Total Log Entries Processed: 110
+Failed Login Attempts: 97
+Successful Logins: 13
+Unique Source IPs: 7
+Unique Usernames Targeted: 7
+Security Alerts Generated: 3
+
+Alerts by Severity:
+  - CRITICAL: 2
+  - HIGH: 1
+  - MEDIUM: 0
+  - LOW: 0
+
+================================================================================
+DETAILED THREAT ANALYSIS
+================================================================================
+
+[ALERT #1] - Severity: CRITICAL
+  Source IP: 203.0.113.45
+  Failed Attempts: 50
+  Targeted Usernames: root
+  First Detected: 2026-01-06 10:58:23
+  Last Detected: 2026-01-06 10:58:23
+  Recommended Action: IMMEDIATE BLOCK
+--------------------------------------------------------------------------------
+
+[ALERT #2] - Severity: CRITICAL
+  Source IP: 198.51.100.88
+  Failed Attempts: 28
+  Targeted Usernames: admin
+  First Detected: 2026-01-06 10:58:23
+  Last Detected: 2026-01-06 10:58:23
+  Recommended Action: IMMEDIATE BLOCK
+--------------------------------------------------------------------------------
+
+[ALERT #3] - Severity: HIGH
+  Source IP: 185.220.101.52
+  Failed Attempts: 14
+  Targeted Usernames: user
+  First Detected: 2026-01-06 10:58:23
+  Last Detected: 2026-01-06 10:58:23
+  Recommended Action: IMMEDIATE BLOCK
+--------------------------------------------------------------------------------
+
+TOP 10 ATTACKING IPs
+--------------------------------------------------------------------------------
+1. 203.0.113.45: 50 attempts (CRITICAL)
+2. 198.51.100.88: 28 attempts (CRITICAL)
+3. 185.220.101.52: 14 attempts (HIGH)
+4. 10.0.0.20: 2 attempts (LOW)
+5. 10.0.0.25: 1 attempts (LOW)
+6. 10.0.0.15: 1 attempts (LOW)
+7. 192.168.1.102: 1 attempts (LOW)
+
+MOST TARGETED USERNAMES
+--------------------------------------------------------------------------------
+  developer: 2 attacking IPs
+  analyst: 2 attacking IPs
+  root: 1 attacking IPs
+  admin: 1 attacking IPs
+  user: 1 attacking IPs
+  engineer: 1 attacking IPs
+
+================================================================================
+SOC ANALYST RECOMMENDATIONS
+================================================================================
+1. Immediately block all CRITICAL and HIGH severity IP addresses
+2. Implement rate limiting on SSH/authentication services
+3. Enable account lockout policies after failed attempts
+4. Consider implementing fail2ban or similar IDS/IPS solutions
+5. Review firewall rules and implement geo-blocking if applicable
+6. Enable MFA for all administrative accounts
+7. Monitor accounts with weak passwords (root, admin, etc.)
+8. Set up automated alerting for authentication anomalies
+
+================================================================================
+END OF REPORT
+================================================================================

@@ -1,0 +1,110 @@
+Jan 06 08:58:11 server01 sshd[6914]: Accepted password for manager from 192.168.1.102 port 64734 ssh2
+Jan 06 08:58:11 server01 sshd[7928]: Accepted password for developer from 192.168.1.102 port 43818 ssh2
+Jan 06 09:04:11 server01 sshd[9816]: Accepted password for engineer from 192.168.1.100 port 47545 ssh2
+Jan 06 09:05:11 server01 sshd[4877]: Accepted password for engineer from 10.0.0.25 port 55514 ssh2
+Jan 06 09:08:11 server01 sshd[6482]: Invalid user developer from 10.0.0.25 port 59726
+Jan 06 09:12:11 server01 sshd[2811]: Accepted password for engineer from 10.0.0.25 port 51112 ssh2
+Jan 06 09:13:11 server01 sshd[2277]: Failed password for developer from 10.0.0.20 port 64058 ssh2
+Jan 06 09:15:11 server01 sshd[3427]: Accepted password for manager from 10.0.0.15 port 51626 ssh2
+Jan 06 09:17:11 server01 sshd[8846]: Accepted password for admin from 10.0.0.20 port 41477 ssh2
+Jan 06 09:21:11 server01 sshd[2831]: Accepted password for developer from 10.0.0.15 port 61933 ssh2
+Jan 06 09:24:11 server01 sshd[1355]: Accepted password for admin from 10.0.0.25 port 51784 ssh2
+Jan 06 09:25:11 server01 sshd[6928]: Accepted password for manager from 10.0.0.25 port 41835 ssh2
+Jan 06 09:31:11 server01 sshd[1779]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=10.0.0.20 user=analyst
+Jan 06 09:33:11 server01 sshd[9933]: Failed password for invalid user root from 203.0.113.45 port 57255 ssh2
+Jan 06 09:34:11 server01 sshd[9437]: Invalid user analyst from 10.0.0.15 port 49238
+Jan 06 09:35:11 server01 sshd[4016]: Failed password for invalid user root from 203.0.113.45 port 40819 ssh2
+Jan 06 09:36:11 server01 sshd[3963]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root
+Jan 06 09:36:11 server01 sshd[8760]: Accepted password for admin from 192.168.1.100 port 55697 ssh2
+Jan 06 09:38:11 server01 sshd[7481]: Accepted password for analyst from 192.168.1.102 port 60345 ssh2
+Jan 06 09:38:11 server01 sshd[7927]: Failed password for root from 203.0.113.45 port 53192 ssh2
+Jan 06 09:38:11 server01 sshd[9199]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.88 user=admin
+Jan 06 09:38:24 server01 sshd[7292]: Failed password for root from 203.0.113.45 port 55283 ssh2
+Jan 06 09:38:38 server01 sshd[2182]: Failed password for invalid user admin from 198.51.100.88 port 44529 ssh2
+Jan 06 09:38:38 server01 sshd[6068]: Invalid user root from 203.0.113.45 port 64455
+Jan 06 09:38:49 server01 sshd[2373]: Failed password for admin from 198.51.100.88 port 43076 ssh2
+Jan 06 09:39:49 server01 sshd[9419]: Failed password for admin from 198.51.100.88 port 61641 ssh2
+Jan 06 09:40:16 server01 sshd[5245]: Invalid user admin from 198.51.100.88 port 43665
+Jan 06 09:40:24 server01 sshd[6984]: Failed password for admin from 198.51.100.88 port 55552 ssh2
+Jan 06 09:40:34 server01 sshd[7747]: Failed password for invalid user admin from 198.51.100.88 port 50969 ssh2
+Jan 06 09:40:38 server01 sshd[8514]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root
+Jan 06 09:40:55 server01 sshd[8954]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.88 user=admin
+Jan 06 09:41:03 server01 sshd[1572]: Invalid user root from 203.0.113.45 port 61573
+Jan 06 09:41:21 server01 sshd[6175]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root
+Jan 06 09:41:34 server01 sshd[8814]: Invalid user root from 203.0.113.45 port 57884
+Jan 06 09:41:43 server01 sshd[6871]: Invalid user root from 203.0.113.45 port 57676
+Jan 06 09:41:55 server01 sshd[3195]: Failed password for admin from 198.51.100.88 port 43557 ssh2
+Jan 06 09:42:02 server01 sshd[3163]: Failed password for invalid user root from 203.0.113.45 port 56208 ssh2
+Jan 06 09:42:20 server01 sshd[1916]: Failed password for invalid user root from 203.0.113.45 port 55647 ssh2
+Jan 06 09:43:11 server01 sshd[6010]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.220.101.52 user=user
+Jan 06 09:43:35 server01 sshd[7800]: Invalid user user from 185.220.101.52 port 51992
+Jan 06 09:43:57 server01 sshd[4372]: Failed password for invalid user user from 185.220.101.52 port 50606 ssh2
+Jan 06 09:44:11 server01 sshd[8863]: Accepted password for manager from 10.0.0.25 port 44939 ssh2
+Jan 06 09:44:23 server01 sshd[9510]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.220.101.52 user=user
+Jan 06 09:44:44 server01 sshd[1232]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.220.101.52 user=user
+Jan 06 09:44:55 server01 sshd[5494]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.88 user=admin
+Jan 06 09:45:06 server01 sshd[3004]: Failed password for invalid user admin from 198.51.100.88 port 55428 ssh2
+Jan 06 09:45:20 server01 sshd[1719]: Invalid user root from 203.0.113.45 port 42431
+Jan 06 09:45:37 server01 sshd[2575]: Failed password for invalid user root from 203.0.113.45 port 49393 ssh2
+Jan 06 09:45:47 server01 sshd[3787]: Invalid user root from 203.0.113.45 port 63969
+Jan 06 09:45:57 server01 sshd[8194]: Failed password for root from 203.0.113.45 port 48974 ssh2
+Jan 06 09:46:11 server01 sshd[8385]: Failed password for invalid user engineer from 192.168.1.102 port 52747 ssh2
+Jan 06 09:46:44 server01 sshd[5054]: Invalid user user from 185.220.101.52 port 61058
+Jan 06 09:47:06 server01 sshd[8336]: Failed password for invalid user admin from 198.51.100.88 port 62995 ssh2
+Jan 06 09:47:28 server01 sshd[9114]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.88 user=admin
+Jan 06 09:47:52 server01 sshd[1137]: Failed password for invalid user admin from 198.51.100.88 port 57934 ssh2
+Jan 06 09:47:57 server01 sshd[7261]: Failed password for root from 203.0.113.45 port 55284 ssh2
+Jan 06 09:48:09 server01 sshd[7567]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.88 user=admin
+Jan 06 09:48:37 server01 sshd[6004]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.88 user=admin
+Jan 06 09:48:57 server01 sshd[7684]: Invalid user root from 203.0.113.45 port 59699
+Jan 06 09:49:10 server01 sshd[8961]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root
+Jan 06 09:49:14 server01 sshd[5649]: Invalid user root from 203.0.113.45 port 61625
+Jan 06 09:49:19 server01 sshd[5402]: Invalid user root from 203.0.113.45 port 40481
+Jan 06 09:49:35 server01 sshd[2358]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root
+Jan 06 09:49:44 server01 sshd[4390]: Failed password for invalid user user from 185.220.101.52 port 49182 ssh2
+Jan 06 09:49:55 server01 sshd[8423]: Failed password for root from 203.0.113.45 port 42223 ssh2
+Jan 06 09:50:17 server01 sshd[8302]: Failed password for invalid user root from 203.0.113.45 port 51132 ssh2
+Jan 06 09:50:21 server01 sshd[7677]: Failed password for invalid user root from 203.0.113.45 port 56772 ssh2
+Jan 06 09:50:37 server01 sshd[4131]: Invalid user admin from 198.51.100.88 port 42422
+Jan 06 09:50:42 server01 sshd[6246]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root
+Jan 06 09:50:44 server01 sshd[7249]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.220.101.52 user=user
+Jan 06 09:51:03 server01 sshd[6854]: Failed password for invalid user root from 203.0.113.45 port 51420 ssh2
+Jan 06 09:51:20 server01 sshd[9738]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root
+Jan 06 09:51:40 server01 sshd[5161]: Invalid user root from 203.0.113.45 port 54850
+Jan 06 09:51:44 server01 sshd[3984]: Failed password for user from 185.220.101.52 port 56533 ssh2
+Jan 06 09:52:07 server01 sshd[5641]: Failed password for root from 203.0.113.45 port 46078 ssh2
+Jan 06 09:53:07 server01 sshd[8050]: Failed password for invalid user root from 203.0.113.45 port 58140 ssh2
+Jan 06 09:53:36 server01 sshd[8188]: Failed password for invalid user root from 203.0.113.45 port 53363 ssh2
+Jan 06 09:53:37 server01 sshd[1288]: Failed password for invalid user admin from 198.51.100.88 port 43931 ssh2
+Jan 06 09:54:02 server01 sshd[5041]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.88 user=admin
+Jan 06 09:54:05 server01 sshd[1976]: Failed password for invalid user root from 203.0.113.45 port 58247 ssh2
+Jan 06 09:54:19 server01 sshd[8580]: Invalid user root from 203.0.113.45 port 56370
+Jan 06 09:54:24 server01 sshd[9284]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root
+Jan 06 09:54:44 server01 sshd[3225]: Failed password for user from 185.220.101.52 port 42302 ssh2
+Jan 06 09:54:45 server01 sshd[6960]: Failed password for invalid user root from 203.0.113.45 port 44201 ssh2
+Jan 06 09:54:58 server01 sshd[8030]: Failed password for user from 185.220.101.52 port 61024 ssh2
+Jan 06 09:55:23 server01 sshd[4706]: Invalid user user from 185.220.101.52 port 49151
+Jan 06 09:55:29 server01 sshd[7295]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.220.101.52 user=user
+Jan 06 09:55:49 server01 sshd[9191]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.220.101.52 user=user
+Jan 06 09:57:02 server01 sshd[7168]: Failed password for admin from 198.51.100.88 port 58163 ssh2
+Jan 06 09:57:12 server01 sshd[4328]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.88 user=admin
+Jan 06 09:57:33 server01 sshd[6095]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.88 user=admin
+Jan 06 09:57:41 server01 sshd[9227]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.88 user=admin
+Jan 06 09:57:45 server01 sshd[7650]: Invalid user root from 203.0.113.45 port 44132
+Jan 06 09:57:46 server01 sshd[4230]: Failed password for invalid user admin from 198.51.100.88 port 64934 ssh2
+Jan 06 09:58:09 server01 sshd[3780]: Failed password for root from 203.0.113.45 port 55409 ssh2
+Jan 06 09:59:09 server01 sshd[6232]: Failed password for root from 203.0.113.45 port 46733 ssh2
+Jan 06 09:59:29 server01 sshd[9558]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root
+Jan 06 09:59:36 server01 sshd[3934]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root
+Jan 06 09:59:45 server01 sshd[4902]: Invalid user root from 203.0.113.45 port 49855
+Jan 06 09:59:46 server01 sshd[7212]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.88 user=admin
+Jan 06 09:59:51 server01 sshd[1767]: Failed password for admin from 198.51.100.88 port 47525 ssh2
+Jan 06 10:00:08 server01 sshd[4129]: Failed password for invalid user root from 203.0.113.45 port 60400 ssh2
+Jan 06 10:00:10 server01 sshd[2804]: Invalid user admin from 198.51.100.88 port 56258
+Jan 06 10:00:25 server01 sshd[2999]: Failed password for invalid user admin from 198.51.100.88 port 43124 ssh2
+Jan 06 10:01:08 server01 sshd[9512]: Invalid user root from 203.0.113.45 port 40231
+Jan 06 10:02:08 server01 sshd[4988]: Failed password for root from 203.0.113.45 port 62087 ssh2
+Jan 06 10:02:16 server01 sshd[5240]: Failed password for invalid user root from 203.0.113.45 port 64958 ssh2
+Jan 06 10:02:41 server01 sshd[5616]: Failed password for invalid user root from 203.0.113.45 port 47918 ssh2
+Jan 06 10:02:49 server01 sshd[9198]: Failed password for root from 203.0.113.45 port 55670 ssh2
+Jan 06 10:03:12 server01 sshd[4751]: authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.45 user=root
